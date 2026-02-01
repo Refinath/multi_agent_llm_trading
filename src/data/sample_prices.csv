@@ -1,0 +1,1 @@
+$(cat /home/oai/share/tmp/trading_project_extract/multi_agent_llm_trading/src/data/sample_prices.csv)
